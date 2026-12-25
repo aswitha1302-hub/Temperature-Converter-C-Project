@@ -38,7 +38,7 @@ To develop a simple C application that performs temperature conversion using con
 3. Member 3 – Davanisha.KH
 
 ## Sample Output
-Screenshots of the program output are available in the Screenshots folder.
+Screenshots of the program output are available in the repository.
 
 ## Conclusion
 This project demonstrates the practical use of conditional statements and arithmetic operations in C programming for temperature conversion.
